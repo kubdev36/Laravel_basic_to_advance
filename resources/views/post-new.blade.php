@@ -1,0 +1,1 @@
+<h1> View tin tức sau khi post </h1>
